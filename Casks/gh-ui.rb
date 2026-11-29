@@ -1,9 +1,9 @@
 cask "gh-ui" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.28.1"
-  sha256 arm:   "7461717a0d14278ea7e086544ef4a9d6ab260b60ec68876f21bb5519be8b60cf",
-         intel: "e5d15ee51a85563f4aa36690930b18cb479c097f5b07940d5bd3a9bcf6548792"
+  version "0.28.2"
+  sha256 arm:   "40622f0dfb4fe77954a5a21adc0c3accfa10f27e67725d381de08864d01575f8",
+         intel: "d065b3fde5cb2e7b6fe517a663e1d1bae63f257b366afe6c6a28c1daa64dbd6d"
 
   url "https://github.com/PlaygrndLabs/gh-ui/releases/download/v#{version}/GitHub-UI-#{arch}.dmg"
   name "GitHub UI"
